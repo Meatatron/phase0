@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+data/**
+!data/**/.gitkeep
+.ipynb_checkpoints/
+.env

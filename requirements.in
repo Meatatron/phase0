@@ -1,0 +1,8 @@
+pandas
+numpy
+jupyterlab
+ipykernel
+psycopg[binary]>=3.2
+SQLAlchemy
+python-dotenv
+pydantic>=2

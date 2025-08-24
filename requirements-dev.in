@@ -1,0 +1,7 @@
+-r requirements.in
+black
+ruff
+isort
+pytest
+pip-tools
+pre-commit
